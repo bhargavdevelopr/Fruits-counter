@@ -1,0 +1,59 @@
+/* Write your CSS here */
+.bg-container {
+  display: flex;
+  justify-content: center;
+  height: 120vh;
+  background-color: #ffd569;
+}
+.fruits-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid transparent;
+  border-radius: 20px;
+  margin: 20px;
+  background-color: #ffffff;
+}
+.heading {
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+  color: #000000;
+  padding: 20px;
+}
+.count {
+  font-family: 'Roboto';
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffd569;
+  padding: 20px;
+}
+.img-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.image-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 50px;
+}
+.image {
+  height: 190px;
+  width: 220px;
+}
+.button {
+  font-family: 'Roboto';
+  font-size: 12px;
+  height: 30px;
+  width: 100px;
+  background-color: #007bff;
+  color: #ffffff;
+  border-radius: 8px;
+  border-style: none;
+  margin: 10px;
+}
